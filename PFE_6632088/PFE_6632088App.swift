@@ -9,9 +9,16 @@ import SwiftUI
 
 @main
 struct PFE_6632088App: App {
+    @StateObject var vm = AppVM()
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            RootView()
+                .environmentObject(vm)
         }
     }
 }
+
+
+
+
+
